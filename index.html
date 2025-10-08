@@ -1,74 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Restaurant — Layout</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mug Life Website</title>
+  <link rel="stylesheet" href="styles.css"
 </head>
 <body>
+
+  <!--Top Bar-->
   <header>
-    <!-- logo is part of the top bar -->
-    <img src="logo.png" alt="Logo" class="header-logo">
-    <h1 class="site-title">Res Name</h1>
+    <img src="logo.png" alt="Mug Life Logo" class="logo"
+    <h1>Mug Life</h1>
   </header>
 
-  <!-- left column (fixed background + first vertical divider) -->
-  <aside>
-    <nav>
-      <a href="#" onclick="loadPage('home'); return false;">Home</a>
-      <div class="dropdown">
-        <a href="#" onclick="return false;">Menu ▾</a>
-        <div class="submenu">
-          <a href="#" onclick="loadPage('appetizers'); return false;">Appetizers</a>
-          <a href="#" onclick="loadPage('main-dishes'); return false;">Main Dishes</a>
-          <a href="#" onclick="loadPage('desserts'); return false;">Desserts</a>
-        </div>
-      </div>
-      <a href="#" onclick="loadPage('contact'); return false;">Contact</a>
-      <a href="#" onclick="loadPage('reservations'); return false;">Reservations</a>
-    </nav>
-  </aside>
 
-  <!-- secondary visual dividers (drawn as separate fixed elements so we can position them precisely) -->
-  <div class="v-divider-2" aria-hidden="true"></div>
-  <div class="h-divider-2" aria-hidden="true"></div>
+  <!--Side Bar-->
+  <nav class="sidebar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">Reservations</a></li>
+    </ul>
+  </nav>
 
-  <!-- main display area: only this scrolls -->
-  <main id="display-area" tabindex="0">
-    <h2>Welcome</h2>
-    <p>This is the display area. Click links in the left menu to swap content here. Only this panel scrolls.</p>
-
-    <!-- filler to demonstrate scrolling -->
-    <div style="height:1600px;"></div>
+  <!--Main Display Area-->
+  <main>
+    <h2>Welcome to the Mug!</h2>
+    <p>Place Holder</p>
   </main>
 
-  <script>
-    function loadPage(page) {
-      const out = document.getElementById('display-area');
-      switch (page) {
-        case 'home':
-          out.innerHTML = '<h2>Home</h2><p>Welcome to our restaurant.</p>';
-          break;
-        case 'appetizers':
-          out.innerHTML = '<h2>Appetizers</h2><p>Our starters are ...</p>';
-          break;
-        case 'main-dishes':
-          out.innerHTML = '<h2>Main Dishes</h2><p>Main course selections ...</p>';
-          break;
-        case 'desserts':
-          out.innerHTML = '<h2>Desserts</h2><p>Sweet treats ...</p>';
-          break;
-        case 'contact':
-          out.innerHTML = '<h2>Contact</h2><p>Call us at (555) 555-5555</p>';
-          break;
-        case 'reservations':
-          out.innerHTML = '<h2>Reservations</h2><p>Book a table ...</p>';
-          break;
-        default:
-          out.innerHTML = '<h2>Welcome</h2><p>Default page.</p>';
-      }
-    }
-  </script>
 </body>
 </html>
