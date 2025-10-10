@@ -1,0 +1,26 @@
+/* ===== Top Header Bar ===== */
+.top-bar {
+    background-color: #f7f1e3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 3px solid #d97a00;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Container for logo and name */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Logo image */
+.logo {
+    height: 60px;
+    width: auto;
+}
