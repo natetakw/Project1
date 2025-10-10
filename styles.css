@@ -1,4 +1,12 @@
-/* ===== Top Header Bar ===== */
+/* Reset browser spacing */
+html, body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Top Header Bar */
 .top-bar {
     background-color: #f7f1e3;
     display: flex;
@@ -24,3 +32,105 @@
     height: 60px;
     width: auto;
 }
+
+/* Restaurant name */
+.top-bar h1 {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 2rem;
+    color: #3b2f2f;
+    margin: 0;
+}
+
+/* Tagline text */
+.tagline {
+    font-family: 'Comic Sans MS', cusive;
+    color: #a65e00;
+    font-size: 1.1rem;
+    margin-right: 30px;
+}
+
+/* Side Bar */
+.sidebar {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 180px;
+    height: calc(100% - 80px);
+    background-color: #f0f0f0;
+    border-right: 3px solid #3b3b3b;
+    padding-top: 20px;
+}
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.sidebar li {
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sidebar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidebar a:hover {
+    color: #008080
+
+}
+/* Main Display Area */
+main {
+    margin-left: 180px;
+    margin-top: 80px;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #f9f6f1;
+}
+
+/* Home Page Styling */
+.wecome {
+    text-align: center;
+    color: #3b2f2f
+}
+.welcome-message {
+        background-image: url(images/cafe_interior.jpg);
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        height: 400px;
+        width: 80%;
+        margin: 20px auto;
+        color: white;
+        padding: 20px;
+        font-size: 38px;
+        text-align: center;
+}
+
+/* Drink of the Week Section */
+.drink-of-the-week {
+    background-color: #fff8f0;
+    border: 2px solid #d97a00;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #3b2f2f;
+}
+
+/* Drink of the month photo Styling */
+.drink-photo img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow:0 6px 12px rgba(0, 0, 0, 0.15);
+    margin-top: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.drink-photo img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
