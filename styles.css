@@ -43,7 +43,7 @@ html, body {
 
 /* Tagline text */
 .tagline {
-    font-family: 'Comic Sans MS', cusive;
+    font-family: 'Comic Sans MS', cursive;
     color: #a65e00;
     font-size: 1.1rem;
     margin-right: 30px;
@@ -79,7 +79,35 @@ html, body {
     color: #008080
 
 }
-/* Main Display Area */
+.sidebar a.active {
+  color: #d97a00;
+  text-decoration: underline;
+}
+
+/* Back to top button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #d97a00;
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+.back-to-top:hover {
+  background-color: #b56300;
+  transform: translateY(-3px);
+  opacity: 1;
+}
+
+/* Main display area */
 main {
     margin-left: 180px;
     margin-top: 80px;
@@ -88,11 +116,8 @@ main {
     background-color: #f9f6f1;
 }
 
-/* Home Page Styling */
-.wecome {
-    text-align: center;
-    color: #3b2f2f
-}
+/* HOME PAGE STYLING */
+
 .welcome-message {
         background-image: url(images/cafe_interior.jpg);
         background-size: cover;
@@ -107,7 +132,7 @@ main {
         text-align: center;
 }
 
-/* Drink of the Week Section */
+/* Drink of the Week section */
 .drink-of-the-week {
     background-color: #fff8f0;
     border: 2px solid #d97a00;
@@ -118,7 +143,7 @@ main {
     color: #3b2f2f;
 }
 
-/* Drink of the month photo Styling */
+/* Drink of the month photo styling */
 .drink-photo img {
     max-width: 80%;
     height: auto;
@@ -128,9 +153,155 @@ main {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Hover effect */
+/* Drink of the month hover effect */
 .drink-photo img:hover {
     transform: scale(1.03);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
+
+/* MENU PAGE STYLING */
+
+.menu {
+  margin-left: 180px;
+  margin-top: 80px;
+  padding: 20px;
+  background-color: #f9f6f1;
+}
+
+.menu-title {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #3e2f26;
+  font-family: 'Poppins', sans-serif;
+}
+
+.menu-intro {
+    text-align: center;
+    color: #5a4a42;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.menu-items {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.menu-items h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #5a4433;
+  border-bottom: 2px solid #d4b098;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.menu-item {
+  background: #fffdf8;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.menu-item h3 {
+  font-size: 1.3em;
+  color: #3e2f26;
+  margin-bottom: 5px;
+}
+
+.menu-item p {
+  color: #6f5e51;
+  font-size: 0.95em;
+}
+
+/* CONTACT PAGE STYLING */
+.contact-page {
+  margin-left: 180px;
+  margin-top: 80px;
+  padding: 20px;
+  background-color: #f9f6f1;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.2em;
+  color: #3e2f26;
+  margin-bottom: 30px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.contact-info {
+  background-color: #fffdf8;
+  border: 2px solid #d97a00;
+  border-radius: 10px;
+  padding: 10px;
+  margin-right: 20px;
+  margin-bottom: 30px;
+  color: #3b2f2f;
+  text-align: center;
+}
+
+.form-section {
+  background-color: #fff8f0;
+  border: 1px solid #d97a00;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {  
+  font-weight: bold;
+  color: #3e2f26;
+}
+
+input, textarea, select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: #d97a00;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #b56300;
+}
+
 
