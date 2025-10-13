@@ -236,6 +236,15 @@ main {
   font-size: 0.95em;
 }
 
+.price {
+  display: block;
+  margin-top: 5px;
+  text-align: center;
+  font-weight: bold;
+  color: #008080;
+  font-size: 1.1em;
+}
+
 /* CONTACT PAGE STYLING */
 
 .contact-page {
